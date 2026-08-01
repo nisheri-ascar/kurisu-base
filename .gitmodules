@@ -1,0 +1,3 @@
+[submodule "kurisu"]
+	path = kurisu
+	url = https://github.com/nisheri-ascar/kurisu
