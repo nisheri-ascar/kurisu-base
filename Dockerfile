@@ -19,4 +19,4 @@ COPY . .
 USER kurisu
 RUN pip3 install -r kurisu/requirements.txt --break-system-packages
 
-CMD ["sh"]
+CMD ["python3", "kurisu/main.py"]
